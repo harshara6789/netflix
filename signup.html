@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up - MyFlix</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Source+Sans+3:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="signup-page">
+  <div class="auth-bg">
+    <div class="auth-overlay"></div>
+    <div class="auth-gradient"></div>
+  </div>
+
+  <main class="auth-container">
+    <a href="login.html" class="auth-logo">MyFlix</a>
+
+    <div class="auth-card glass-card">
+      <h1 class="auth-title">Create Account</h1>
+      <p class="auth-subtitle">Start your entertainment journey today</p>
+
+      <form id="signup-form" class="auth-form" novalidate>
+        <div class="input-group">
+          <input type="text" id="fullName" name="fullName" placeholder=" " required autocomplete="name">
+          <label for="fullName">Full Name</label>
+          <span class="input-error" id="fullName-error"></span>
+        </div>
+
+        <div class="input-group">
+          <input type="email" id="email" name="email" placeholder=" " required autocomplete="email">
+          <label for="email">Email</label>
+          <span class="input-error" id="email-error"></span>
+        </div>
+
+        <div class="input-group">
+          <input type="password" id="password" name="password" placeholder=" " required autocomplete="new-password" minlength="6">
+          <label for="password">Password</label>
+          <span class="input-error" id="password-error"></span>
+        </div>
+
+        <div class="input-group">
+          <input type="password" id="confirmPassword" name="confirmPassword" placeholder=" " required autocomplete="new-password">
+          <label for="confirmPassword">Confirm Password</label>
+          <span class="input-error" id="confirmPassword-error"></span>
+        </div>
+
+        <button type="submit" class="btn-primary btn-full" id="signup-btn">
+          <span class="btn-text">Sign Up</span>
+          <span class="btn-loader"></span>
+        </button>
+      </form>
+
+      <p class="auth-footer">
+        Already have an account? <a href="login.html">Sign In</a>
+      </p>
+    </div>
+  </main>
+
+  <div id="toast" class="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>

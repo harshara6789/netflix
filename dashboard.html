@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MyFlix - Watch Movies & Shows</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Source+Sans+3:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="dashboard-page">
+  <nav class="navbar">
+    <a href="dashboard.html" class="nav-logo">MyFlix</a>
+    <div class="nav-search">
+      <input type="search" id="movie-search" placeholder="Search movies, series..." autocomplete="off">
+      <button type="button" class="search-btn" id="search-btn" aria-label="Search">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+      </button>
+    </div>
+    <div class="nav-user">
+      <span class="user-name" id="user-name"></span>
+      <button class="btn-logout" id="logout-btn">Logout</button>
+    </div>
+  </nav>
+
+  <header class="hero" id="hero-section">
+    <div class="hero-bg" id="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1 class="hero-title" id="hero-title">Loading...</h1>
+      <p class="hero-meta">
+        <span id="hero-year"></span>
+        <span class="separator">•</span>
+        <span class="hero-rating" id="hero-rating"></span>
+      </p>
+      <p class="hero-description" id="hero-description"></p>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <section class="movies-section">
+      <h2 class="section-title">
+        <span id="section-heading">Movies for You</span>
+        <span class="search-hint">Try: Avengers, Batman, Inception</span>
+      </h2>
+
+      <div class="movies-grid" id="movies-grid">
+        <div class="loading-state" id="loading-state">
+          <div class="spinner"></div>
+          <p>Loading movies...</p>
+        </div>
+        <div class="empty-state" id="empty-state" style="display: none;">
+          <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <p>No movies found. Try a different search.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal" id="movie-modal">
+    <div class="modal-overlay"></div>
+    <div class="modal-content glass-card">
+      <button class="modal-close" id="modal-close" aria-label="Close">&times;</button>
+      <div class="modal-body">
+        <div class="modal-poster">
+          <img id="modal-poster" src="" alt="">
+          <span class="poster-placeholder" id="poster-placeholder">No poster available</span>
+        </div>
+        <div class="modal-info">
+          <h2 id="modal-title"></h2>
+          <p class="modal-meta">
+            <span id="modal-year"></span>
+            <span class="separator">•</span>
+            <span id="modal-type"></span>
+            <span class="separator">•</span>
+            <span class="modal-rating" id="modal-rating"></span>
+          </p>
+          <p class="modal-genre" id="modal-genre"></p>
+          <p class="modal-plot" id="modal-plot"></p>
+          <p class="modal-detail"><strong>Director:</strong> <span id="modal-director"></span></p>
+          <p class="modal-detail"><strong>Actors:</strong> <span id="modal-actors"></span></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
