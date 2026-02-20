@@ -14,7 +14,7 @@ git add .
 git commit -m "Add MyFlix Netflix-style frontend app"
 git branch -M main
 echo.
-echo When prompted: Username = harshara6789, Password = your PAT (paste it, do NOT type as command)
+echo IMPORTANT: When a BROWSER or POPUP asks for login - enter PAT there. NEVER paste PAT in this terminal!
 echo.
 git push -u origin main
 
